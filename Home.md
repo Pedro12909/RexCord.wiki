@@ -17,7 +17,7 @@ RexCord is a Discord Bot, written in Java, that uses the popular interface [Disc
 
 2. Install [Git](https://git-scm.com) 
 
-3. Head out to the [Releases](https://github.com/Pedro12909/RexCord/releases) page and download the latest zip file. Alternatively, you can manually [clone](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository#_git_cloning) the repository. It should look something like this:
+3. [Clone](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository#_git_cloning) the repository. It should look something like this:
 
 ![Current directory as of 0.2.1](https://i.gyazo.com/5b52dce4f942236b42cab96db0d35c95.png)
 
