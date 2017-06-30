@@ -1,4 +1,4 @@
-# Home
+# RexCord
 
 Welcome to RexCord's wiki page. In here you should find useful documentation, as well as instructions on how to install and contribute to RexCord.
 
