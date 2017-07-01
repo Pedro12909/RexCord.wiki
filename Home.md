@@ -13,7 +13,7 @@ RexCord is a Discord Bot, written in Java, that uses the popular interface [Disc
 
 ## Installing RexCord
 
-1. Make sure you have Java and Maven on your local machine. ([How to install Maven on Windows](https://www.mkyong.com/maven/how-to-install-maven-in-windows/))
+1. Make sure you have Java and Maven installed in your local machine. ([How to install Maven on Windows](https://www.mkyong.com/maven/how-to-install-maven-in-windows/))
 
 2. Install [Git](https://git-scm.com) 
 
