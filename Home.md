@@ -53,3 +53,23 @@ token = exampletokenhere4324783273928
 ## Help
 
 If you need help setting up your bot, feel free to join [RexCord's Official Discord Server](https://discord.gg/DkkWQ6W)!
+
+***
+
+## Contributing
+
+Do you feel like helping RexCord development? Did you found any bug that you would like to report the team? Do you have any suggestions for future RexCord features? Don't worry, the team would love to hear your suggestions and improvements!
+
+***To start contributing:***
+
+1. Clone our [repository](https://github.com/Pedro12909/RexCord.git)
+
+2. You can check our [Issues](https://github.com/Pedro12909/RexCord/issues) page and see RexCord open issues.
+
+3. Start your development and when you finish it post your resolution on the issue comments, with a brief description of what you've done!
+
+***For suggestions and bug reports:***
+
+1. Check our [Issues](https://github.com/Pedro12909/RexCord/issues) page.
+
+2. Search if your suggestion/bug report already exists. If it doesnt, create one and explain us!
