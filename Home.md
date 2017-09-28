@@ -62,14 +62,14 @@ Do you feel like helping RexCord development? Did you found any bug that you wou
 
 ***To start contributing:***
 
-1. Clone our [repository](https://github.com/Pedro12909/RexCord.git)
+1. Create a fork of our [repository](https://github.com/Pedro12909/RexCord.git)
 
-2. You can check our [Issues](https://github.com/Pedro12909/RexCord/issues) page and see RexCord open issues.
+2. Check for bugs/issues on our [Issues](https://github.com/Pedro12909/RexCord/issues) page.
 
-3. Start your development and when you finish it post your resolution on the issue comments, with a brief description of what you've done!
+3. On your forked repo, create a new branch from dev.
 
-***For suggestions and bug reports:***
+4. Start coding.
 
-1. Check our [Issues](https://github.com/Pedro12909/RexCord/issues) page.
+5. When you think you're done, execute `mvn verify` in your favorite terminal.
 
-2. Search if your suggestion/bug report already exists. If it doesnt, create one and explain us!
+6. If the build passes, commit it and create a pull request to our dev branch!
