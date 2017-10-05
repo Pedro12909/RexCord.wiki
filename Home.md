@@ -52,6 +52,6 @@ token = exampletokenhere4324783273928
 
 ## Help
 
-If you need help setting up your bot, feel free to join [RexCord's Official Discord Server](https://discord.gg/DkkWQ6W)!
+If you need help setting up your bot, feel free to join [RexCord's Official Discord Server](https://discord.gg/SQfyeUE)!
 
 ***
