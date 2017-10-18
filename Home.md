@@ -37,7 +37,7 @@ RexCord is a Discord Bot, written in Java, that uses the popular interface [Disc
 token =
 ```
 
-8. Copy your bot's token and paste it after the `=` found above
+8. Copy your bots token and paste it after the `=` found above
 
 ```
 # Bot Token (insert your bot's token after the '=' sign)
